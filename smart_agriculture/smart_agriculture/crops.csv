@@ -1,7 +1,0 @@
-crop,season,soil_types,ph_min,ph_max,water_need,notes,source,last_review
-Rice,Kharif,Clay;Loam,5.5,7.0,High,Needs standing or assured water.,Illustrative - not validated,Not reviewed
-Wheat,Rabi,Loam;Clay loam,6.0,7.5,Medium,Prefers a cool growing season.,Illustrative - not validated,Not reviewed
-Maize,Kharif,Loam;Sandy loam,5.8,7.5,Medium,Avoid waterlogging.,Illustrative - not validated,Not reviewed
-Chickpea,Rabi,Loam;Black,6.0,7.5,Low,Legume; useful in crop rotation.,Illustrative - not validated,Not reviewed
-Groundnut,Kharif,Sandy loam;Red,6.0,7.0,Low,Needs well-drained soil.,Illustrative - not validated,Not reviewed
-Green gram,Zaid,Loam;Sandy loam,6.2,7.5,Low,Short-duration legume.,Illustrative - not validated,Not reviewed
